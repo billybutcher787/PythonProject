@@ -1,8 +1,8 @@
-# PythonProject
+# SimScore-Analyze
 Custom Python tool for algorithmic analysis and structural similarity scoring across Amharic and Tigrigna using phoneme and word level decomposition.
 
 [![Python Version](https://img.shields.io/badge/Python-3.x-blue?style=flat-square)](https://www.python.org/)
-[![License](https://img.shields.io/badge/License-Unspecified-lightgray?style=flat-square)](LICENSE)
+[![License](https://img.shields.io/badge/License-MIT-green?style=flat-square)](LICENSE)
 [![Status](https://img.shields.io/badge/Status-Complete-brightgreen?style=flat-square)](##-Project-Overview)
 
 ---
@@ -16,18 +16,19 @@ Custom Python tool for algorithmic analysis and structural similarity scoring ac
 - [🛠️ Technical Implementation](#technical-implementation)
 - [⚙️ Requirements and Installation](#requirements-and-installation)
 - [💡 Execution](#execution)
+- [📄 License](#license)
 
 ---
 
 ## 🎯 Project Overview
 
-This project addresses a critical challenge in building language technology (specifically Text-to-Speech systems) for **under-resourced Ethiosemitic languages, Amharic and Tigrigna.**
+This project addresses a critical challenge in building language technology (specifically Text-to-Speech systems) for **under-resourced Ethiosemitic languages, Amharic and Tigrigna**.
 
 The primary objective was to **computationally quantify the structural similarity** between the two languages to provide a data-driven justification for the feasibility of resource reuse in application development.
 
 ## 📊 Key Findings: Data-Driven Resource Strategy
 
-The Python analysis revealed a highly significant distinction between vocabulary and phonetic structure, validating a sub-word resource-sharing strategy.
+The Python analysis provided a comprehensive view of the similarities and differences, revealing a high distinction between vocabulary and phonetic structure.
 
 ### Phoneme Overlap
 | Metric | Value |
@@ -47,18 +48,18 @@ The Python analysis revealed a highly significant distinction between vocabulary
 
 The analysis required the engineering of a specialized, multi-stage Python pipeline due to the lack of standard library support for the Ethiosemitic Ge'ez script.
 
-**Core Technical Challenges Solved:**
+**Core Technical Components:**
 
-1.  **Custom Transliteration Mapping:** A foundational dictionary-based data structure was implemented to accurately map Ge'ez characters to a Latin-based phonetic representation, normalizing the input for algorithmic processing.
-2.  **Phoneme Splitting Algorithm:** A unique function was developed using iterative logic based on a predefined list of Ethiosemitic phonemes for correct word decomposition.
-3.  **Frequency Analysis:** Custom functions leveraged the `collections.Counter` library to calculate mutual frequencies and determine the final overlap percentages with high accuracy.
+* **Custom Transliteration Mapping:** A dictionary-based data structure was implemented to map Ge'ez characters to a Latin-based phonetic representation for algorithmic processing.
+* **Phoneme Splitting Algorithm:** A unique function (`split_into_phonemes`) was developed using iterative logic based on a predefined list of Ethiosemitic phonemes.
+* **Frequency Analysis:** Custom functions were used alongside `collections.Counter` to calculate word and phoneme mutual frequencies and overlaps.
 
 ## ⚙️ Requirements and Installation
 
 | Component | Detail |
 | :--- | :--- |
 | **Language** | Python 3 |
-| **Required Library** | `collections.Counter` (Standard Library) |
+| **Required Libraries** | `string` and `collections.Counter` |
 
 ### Clone the Repository:
 
