@@ -1,4 +1,4 @@
-# PythonProject
+# Project
 Custom Python tool for algorithmic analysis and structural similarity scoring across Amharic and Tigrigna using phoneme and word level decomposition.
 
 ## 📜 Table of Contents
